@@ -6,7 +6,7 @@
 #### Diseño de la solución:
 
 ---
-* Entradas: 
+* Entradas: Archivos de imágenes y sonidos. 
 * Salidas: Ventana del juego que muestra las imágenes y los sonidos correspondientes. 
 * Condiciones de operación:
    *  
