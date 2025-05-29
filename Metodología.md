@@ -1,8 +1,11 @@
 ### Pygame con sonido
 ---
-#### Objetivo: Jugar una animación de 800x600 píxeles en la Raspberry Pi donde el objeto a animar se desplace en toda la pantalla del juego y donde al tocar la imagen se implementen efectos sonoros.
+**Objetivo:** Jugar una animación de 800x600 píxeles en la Raspberry Pi donde el objeto a animar se desplace en toda la pantalla del juego y donde al tocar la imagen se implementen efectos sonoros.
 ---
-* Entradas:
+#### Diseño de la solución:
+
+---
+* Entradas: 
 * Salidas:
 * Condiciones de operación:
 ---
