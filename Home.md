@@ -7,6 +7,7 @@
 ---
 
 Este proyecto consiste en desarrollar un juego con ayuda de la librería **pygame** y con **PyQt5** , este último permite interactuar con objetos gráficos en el juego. Además, también se utilizaron efectos de sonido y dos imágenes diferentes para la interacción del usuario con el juego.
+
 ---
 ### Materiales:
 * Python
